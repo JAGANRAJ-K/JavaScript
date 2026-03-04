@@ -1,0 +1,54 @@
+/* *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+} */
+/* div{
+   width: 100%;
+    display: flex;
+    gap: 20px;
+    background-color: blue;
+}
+
+@media (min-width:501px) and (max-width:1000px) {
+    div{
+        justify-content: center;
+        background-color: aqua;
+    }
+
+}
+
+@media (max-width:500px){
+    div{
+         justify-content:end;
+         background-color: brown;
+        }
+   
+
+}
+@media (min-width:0px) and (max-width:410px){
+    div{
+        background-color: grey;
+    }
+    h1{
+        color: black;
+    }
+} */
+html{
+    font-size: 40px;
+}
+div{
+    font-size: 10px;
+}
+div>h1{
+    font-size: 2rem;
+}
+div>p{
+    font-size: 2rem;
+}
+
+@media(max-width:412px){
+    html{
+        font-size: 20px;
+    }
+}

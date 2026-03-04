@@ -1,0 +1,36 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+
+section{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 30px; */
+    background-image: linear-gradient(to right,pink,rgb(255, 247, 247));
+}
+
+section>div{
+    height: 300px;
+    width: 450px;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    background-color: black;
+}
+
+div>button{
+    display: block;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 2px 2px 2px black;
+    box-shadow: 2px 2px 2px;
+    border: 1px solid black;
+}

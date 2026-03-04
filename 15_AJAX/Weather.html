@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        section{
+            height: 100vh;
+            background-image: linear-gradient(to bottom,skyblue,white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        div>input,button{
+            padding: 12px;
+            border-radius: 10px;
+            border: none;
+            box-shadow: 0px 0px 5px grey;
+
+        }
+    </style>
+</head>
+<body>
+    
+<section>
+    <div>
+        <input type="text">
+        <button>Search</button>
+    </div>
+    <div class="output"></div>
+</section>
+
+
+    <script src="./Weather.js"></script>
+</body>
+</html>
