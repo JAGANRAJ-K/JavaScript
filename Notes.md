@@ -640,3 +640,69 @@ here we have to define how we send the data.
 
 <!-- Body -->
 the actual data which should be sent should be in body.
+
+<!-- Synchronous -->
+
+It will block the next code execution is called as Synchronous.
+
+<!-- Asynchronous -->
+Non-Blocking execution is called as Asynchronous.
+
+
+---JavaScript is Single threaded language.That means all the execution will happen in one call stack.
+---Call Stack:
+        Here Synchronous code will be readed and executed first line by line whenever it encounter any asynchronous operation like promise,dom events,fetch,timer function It will push asynchronous code to web API.
+
+---Web Api:
+        Till promise got resolved or rejected or timer got expired or DOM events got triggered there call back function will wait in web Api.Once it get triggered it will push the call back function to call back queue
+
+CallBack Queue:
+
+        In Call back queue we have two queue:
+        1.Micro task Queue
+        2.Macro task Queue
+
+MicroTask Queue:
+        In Micro task queue promise call back function will be there
+
+MacroTask Queue:
+        In Micro task queue DOM events,Timer function call back function will be there
+
+Event loop:
+    Event loop will keep on checking whether call stack is empty or not.
+    Whenever it is empty it will assign call back function from micro task queue.When call stack is empty then it assign call back function from macro task queue.
+
+
+                CallStack                                       Web API
+                    |                                              |
+    Synchronous->----log("hi");                               Set Timeout  ,Set Interval
+                                                            DOM Events  ,Fetch
+    Asynchronous->SetTimeout(()=>{},2000)
+                \>myPromise.then(()=>{})
+                                                            Callback Queue
+                                                            1st Microtask Queue
+                                                            promise callback()
+    Synchronous->----log("Bye");                            2nd macrotask queue
+                                                            Dom events callback()
+                                                            Timer callback()
+
+
+Destructure:
+    It is used to extract elements from array and properties from object and assign them to seperate variable.
+
+    Syntax:
+    array destructure-
+                    let ipl=["csk","mi","srh","kkr"];
+                    let [first,second]=ipl;
+
+    Object destructure-
+                    let obj={
+                        name:"vignesh",
+                        mobile:123456789,
+                        email:abc@gmail.com
+                    }
+                    let {name,mobile}=obj;
+
+<!-- ?Note -->
+    For array destructuring we can provide any name as variable name but order should be same.
+    For Object destructuring Variable name and key should be same but order can be different.
