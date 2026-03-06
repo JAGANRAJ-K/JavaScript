@@ -706,3 +706,43 @@ Destructure:
 <!-- ?Note -->
     For array destructuring we can provide any name as variable name but order should be same.
     For Object destructuring Variable name and key should be same but order can be different.
+
+<!--! REST & SPREAD OPERATOR  -->
+
+Both are represent by 3 dots(...).while declaring if we use 3 dots that is rest operation while assigning if we use ... that is spread operator.
+
+REST--- it is used to pack the elements or properties.It is used for array destructuring,object destructuring and function it is used as parameter.
+
+SPREAD-- it is used to unpack the elements or properties .It is used for copy the array,copy the object,merge array,merge object and in function it is used as argument.
+
+
+
+Copy:
+we can copy in 4 ways:
+ value copy---all primitive values default it will do value copy.
+ reference copy --- it will not copy the value it will copy the reference address.if we do changes in one object it will affect all the refered object.
+ let obj2=obj;
+ Shallow copy-----here first level properties will be copied the values but nested object will be refered.so if we do changes in first level property it will not affect other objects but if we do changes in nested object it will affect all the refered object
+
+ We can achieve this in 2 ways:
+ 1.spread operator ---let obj2={...obj};
+ 2.Object.assign()----let obj3=Object.assign({},obj)
+
+ Deep copy---it will create entirely new object with reference for nested object also.so if we do changes anywhere in one object it will never affect other object
+
+ We can acheive this in 2 ways:
+1.let obj3=JSON.parse(JSON.stringify(obj));
+2.let obj4=structuredClone(obj);
+
+What is javascript?
+it is a high level programming language.it is used to created dynamic web pages
+
+characteristics of js:
+    1.Scripting language---it will not have compiler
+    2.Interpreted language---it will read the code line by line
+    3.loosely typed---it will not have strict syntax and there is no need to define data type
+    4.dynamically type---data types will be determine at the run time
+    5.single thread---all the execution will happen on call stack
+    6.synchronous in nature but can perform asynchronous
+    7.high level programing language--understandable by human
+    8.object based language--- in js all are object
